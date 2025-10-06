@@ -20,6 +20,24 @@ install.packages("showtext")
 library(tidyverse)
 library(ggplot2)
 library(dplyr)
+----------------
+📂 Estructura del repositorio
+
+analisis_youtube.Rmd → Archivo principal que contiene el análisis completo, código y visualizaciones.
+
+top100_youtube_2025.csv → Dataset utilizado para el análisis (no incluido por motivos de licencia / tamaño).
+
+README.md → Documento de descripción del proyecto.
+----------------
+▶️ Cómo ejecutar el proyecto
+
+Clona este repositorio o descárgalo como archivo .zip.
+
+Abre el archivo analisis_youtube.Rmd en RStudio.
+
+Instala las librerías requeridas (ver sección anterior).
+
+Ejecuta el documento línea por línea o utiliza el botón Knit para generar un reporte HTML o PDF.
 
 -----
 📊 Principales análisis incluidos
@@ -37,7 +55,7 @@ library(dplyr)
 ⏱️ Duración de las canciones más populares y análisis de patrones.
 
 🖌️ Gráficos personalizados con ggplot2, usando escalas en millones, colores manuales y ajustes estéticos.
------
+------------------------------
 
 📝 Notas adicionales
 
@@ -48,7 +66,16 @@ Se utilizan funciones de dplyr como arrange(), slice_max(), group_by() y summari
 La personalización de gráficos incluye títulos centrados, leyendas editadas y paletas manuales (rainbow() y scale_fill_manual).
 
 El análisis puede adaptarse fácilmente a otros datasets de YouTube o música modificando el archivo .csv.
+---------------------------------
+📜 Licencia
+
+Este proyecto se distribuye con fines educativos y de portafolio.
+Los datos utilizados pertenecen a sus respectivas fuentes originales (YouTube).
+----------------------------------
+📌 Autor
+
+Roy
+📅 2025
+💻 Proyecto personal – Análisis de tendencias musicales en YouTube
 
 ---
-ary(scales)
-library(showtext)
